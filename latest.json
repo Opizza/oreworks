@@ -1,0 +1,34 @@
+{
+ "version": "0.8.0",
+ "file": "ore-works-0.8.0.pack",
+ "size": 708638,
+ "sha256": "0f0cf5d7c5038bbc64b2b485c30225c93c6b37bc20869c6e9ea999669fb7cd1f",
+ "needs": 1,
+ "notes": [
+  {
+   "version": "0.8.0",
+   "title": "The launcher",
+   "lines": [
+    "The game now updates itself. Just open it and press Play.",
+    "Your saves are copied before every update, so nothing gets lost."
+   ]
+  },
+  {
+   "version": "0.7.0",
+   "title": "Special drones",
+   "lines": [
+    "Drone Ports cost $2M and need a lot of power.",
+    "You start with 2 drones. Unlock up to 30 in the Motors part of the upgrade map."
+   ]
+  },
+  {
+   "version": "0.6.0",
+   "title": "Research and drones",
+   "lines": [
+    "Unlock recipes in a Lab.",
+    "Underground Belts, Storage Boxes, Overflow Splitters and Drone Ports.",
+    "39 achievements, and blueprint codes to share with friends."
+   ]
+  }
+ ]
+}
