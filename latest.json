@@ -1,10 +1,27 @@
 {
- "version": "0.10.0",
- "file": "ore-works-0.10.0.pack",
- "size": 744927,
- "sha256": "94bc6db136cbd37876adb2d5343400bd06147c60e8e8bd12533593089fb84e71",
+ "version": "0.11.1",
+ "file": "ore-works-0.11.1.pack",
+ "size": 778245,
+ "sha256": "61ca594c61253b5ccfbfe60197803117e864842102df930c42e29a39a7b6a772",
  "needs": 1,
  "notes": [
+  {
+   "version": "0.11.1",
+   "title": "Small update",
+   "lines": [
+    "Small changes behind the scenes."
+   ]
+  },
+  {
+   "version": "0.11.0",
+   "title": "Trains",
+   "lines": [
+    "Lay Tracks across your land, build stations and let trains carry items, water and oil.",
+    "Every train has a control window. It can leave when it is full, empty, after some time, or when nothing moves any more.",
+    "Up to 8 wagons, 10 stars, and you can tell a stop to take only one kind of item.",
+    "Press Z to see all your trains. Pipes now go under tracks by themselves."
+   ]
+  },
   {
    "version": "0.10.0",
    "title": "Oil, water and fire",
